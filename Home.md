@@ -1,1 +1,1 @@
-Welcome to the xo-dp wiki!
+XO DP é Uma Calculadora de médias da FATEC Mauá, um aplicativo para Android desenvolvido com ajuda do MIT APP Inventor, é um programa opensource, ou seja, de código fonte conhecido, deixamos um convite: faça um fork do xo dp  
